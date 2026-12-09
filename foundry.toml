@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "0.8.24"
+# Aevum runs the Shanghai EVM — Cancun bytecode deploys there, then reverts
+# with "invalid opcode" at runtime. Never raise this.
+evm_version = "shanghai"
+optimizer = true
+optimizer_runs = 200
+
+[rpc_endpoints]
+aevum = "https://rpc-test.qday.info"
+
+[etherscan]
+# Aevum explorer verification is not available yet (see README); addresses +
+# exact commit links are the verification evidence for this challenge.
